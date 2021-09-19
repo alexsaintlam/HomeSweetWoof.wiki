@@ -8,13 +8,13 @@ entities: {
                     username: "richyrich",
                     email: "lol@gmail.com",
                     joined: "Jan 1st, 2020"
-                }
+                },
                 2:{
                     id: 2,
                     username: "cindyrella",
                     email: "disney@gmail.com",
                     joined: "Feb 31st, 2019"
-                }
+                },
         },
         shelter: {
                 1:{
@@ -22,13 +22,13 @@ entities: {
                     username: "Dog Shelter1"
                     email: "dogshelter@gmail.com"
                     joined: "Jan 1st, 2020"
-                }
+                },
                 2:{
                     id:2
                     username: "Dog Shelter2"
                     email: "dogshelter@gmail.com"
                     joined: "Jan 1st, 2020"
-                }
+                },
 
         }
 
@@ -40,6 +40,7 @@ entities: {
             breed: "maltese"
             sex: "M"
             age: "16"
+            shelter_id:2
         },
         2:{
             id:2,
@@ -47,7 +48,8 @@ entities: {
             breed: "maltese"
             sex: "M"
             age: "3"
-        }
+            shelter_id:1
+        },
 
     }
     
