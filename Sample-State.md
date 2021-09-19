@@ -1,35 +1,35 @@
 ```js
-
 entities: {
     users: {
-        person: {
-                1:{
-                    id:1
-                    username: "richyrich",
-                    email: "lol@gmail.com",
-                },
-                2:{
-                    id: 2,
-                    username: "cindyrella",
-                    email: "disney@gmail.com",
-                },
-        },
-        shelter: {
-                1:{
-                    id:1
-                    username: "Dog Shelter1"
-                    email: "dogshelter@gmail.com"
-                    location: "New York"
-                },
-                2:{
-                    id:2
-                    username: "Dog Shelter2"
-                    email: "dogshelter@gmail.com"
-                    location: "Texas"
-                },
+            1:{
+                id:1
+                username: "richyrich",
+                email: "lol@gmail.com",
+                location: "New York"
+                type: "adopter"
+            },
+            2:{
+                id: 2,
+                username: "cindyrella",
+                email: "disney@gmail.com",
+                location: "New York"
+                type: "adopter"
+            },
 
-        }
-
+            3:{
+                id:1
+                username: "Dog Shelter1"
+                email: "dogshelter@gmail.com"
+                location: "New York"
+                type: "shelter"
+            },
+            4:{
+                id:2
+                username: "Dog Shelter2"
+                email: "dogshelter@gmail.com"
+                location: "Texas"
+                type: "shelter"
+            },
     },
     dogs:{
         1:{
@@ -64,4 +64,3 @@ errors: {
     login: ["Wrong Username/Password combination"],
     signup: ["Username taken, Password too short"]
 }
-```
