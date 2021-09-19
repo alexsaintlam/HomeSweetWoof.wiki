@@ -39,6 +39,7 @@ entities: {
             sex: "M"
             age: "16"
             shelter_id:2
+            appointment: {}
         },
         2:{
             id:2,
