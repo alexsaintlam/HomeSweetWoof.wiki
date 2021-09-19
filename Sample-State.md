@@ -7,13 +7,11 @@ entities: {
                     id:1
                     username: "richyrich",
                     email: "lol@gmail.com",
-                    joined: "Jan 1st, 2020"
                 },
                 2:{
                     id: 2,
                     username: "cindyrella",
                     email: "disney@gmail.com",
-                    joined: "Feb 31st, 2019"
                 },
         },
         shelter: {
@@ -21,13 +19,13 @@ entities: {
                     id:1
                     username: "Dog Shelter1"
                     email: "dogshelter@gmail.com"
-                    joined: "Jan 1st, 2020"
+                    location: "New York"
                 },
                 2:{
                     id:2
                     username: "Dog Shelter2"
                     email: "dogshelter@gmail.com"
-                    joined: "Jan 1st, 2020"
+                    location: "Texas"
                 },
 
         }
