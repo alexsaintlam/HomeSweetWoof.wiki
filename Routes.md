@@ -20,7 +20,6 @@
 * `GET /api/appointment/:id` 1 appointment
 * `GET /api/appointments/` all appointments
 * `POST /api/appointments/` create appointment
-* `PATCH /api/appointments/:id`  update appointment
 * `DELETE /api/appointments/:id`  delete appointment
 
 ### `sessions`
