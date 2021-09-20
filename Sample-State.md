@@ -34,18 +34,18 @@ entities: {
     dogs:{
         1:{
             id:1,
-            dogname: "Rem"
+            name: "Rem"
             breed: "maltese"
-            sex: "M"
+            gender: "M"
             age: "16"
             shelter_id:2
             appointment: {}
         },
         2:{
             id:2,
-            dogname: "Rem"
+            name: "Rem"
             breed: "maltese"
-            sex: "M"
+            gender: "M"
             age: "3"
             shelter_id:1
             appointment: {}
