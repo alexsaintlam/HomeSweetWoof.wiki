@@ -7,31 +7,40 @@ Alex, Julian, Kira, Winnie - User authentication
 Alex - Signup/login modal
 
 ## Monday 9/20 
-Alex - 
+Alex - Dog listing backend
 
-Julian - 
+Julian - Profile page backend
 
-Kira - Dog index components / styling
+Kira - Landing page frontend + Profile pages frontend
 
-Winnie - Landing page components / styling (includes signup/login forms)
+Winnie - Dog index frontend
+
+## Tuesday 9/21
+Alex - Appointments backend
+
+Julian - Appointments backend
+
+Kira - Finish Monday's frontend work + appointments frontend
+
+Winnie - Finish Monday's frontend work + appointments frontend
 
 ## Wednesday 9/22
-Alex - 
+Alex - Filtering backend, start websockets
 
-Julian - 
+Julian - Filtering backend, start websockets
 
-Kira -
+Kira - Filtering frontend
 
-Winnie -
+Winnie - Start websockets (research / share with group)
 
 ## Thursday 9/23
-Alex - 
+Alex - Catch up/websockets/final touch-ups
 
-Julian - 
+Julian - Catch up/websockets/final touch-ups
 
-Kira -
+Kira - Catch up/websockets/final touch-ups
 
-Winnie -
+Winnie - Catch up/websockets/final touch-ups
 
 ## Friday 9/24
 Alex, Julian, Kira, Winnie - Production Readme
