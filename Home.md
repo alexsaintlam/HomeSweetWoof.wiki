@@ -8,3 +8,4 @@ Home Sweet Woof is a MERN stack application that connects potential dog adopters
 - [Technologies and Technical Challenges](https://github.com/alexsaintlam/AdoptADog/wiki/Technologies-and-Technical-Challenges)
 - [Group Members and Work Breakdown](https://github.com/alexsaintlam/AdoptADog/wiki/Group-Members-and-Work-Breakdown)
 - [Backend Routes](https://github.com/alexsaintlam/AdoptADog/wiki/Backend-Routes)
+- [Sample State](https://github.com/alexsaintlam/AdoptADog/wiki/Sample-State)
