@@ -6,6 +6,17 @@ Alex, Julian, Kira, Winnie - User authentication
 
 ## Monday 9/20 
 Alex - 
+
 Julian - 
+
 Kira - Dog index components / styling
+
 Winnie - Landing page components / styling (includes signup/login forms)
+
+## Wednesday 9/22
+
+## Thursday 9/23
+
+## Friday 9/24
+Alex, Julian, Kira, Winnie - Production Readme
+
