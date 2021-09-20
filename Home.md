@@ -1,4 +1,4 @@
-[LIVE Link]
+[LIVE Link (to be added)]
 
 Welcome to the Home Sweet Woof / AdoptADog wiki!
 Home Sweet Woof is a MERN stack application that connects potential dog adopters with dogs in need of a new home. Shelters may sign up and create profiles for their dogs. People looking to adopt a dog may create an account and view dogs to potentially adopt.
