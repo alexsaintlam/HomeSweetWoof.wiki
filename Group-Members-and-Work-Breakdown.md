@@ -3,6 +3,7 @@ Alex Lam, Julian Kang, Kira Porter, Winnie Ng
 
 ## Sunday 9/19
 Alex, Julian, Kira, Winnie - User authentication
+Alex - Signup/login modal
 
 ## Monday 9/20 
 Alex - 
