@@ -38,7 +38,7 @@ entities: {
             breed: "maltese"
             gender: "M"
             age: "16"
-            user_id:2
+            user_id:3
             appointment: {}
         },
         2:{
@@ -47,7 +47,7 @@ entities: {
             breed: "maltese"
             gender: "M"
             age: "3"
-            user_id:1
+            user_id:4
             appointment: {}
         },
 
