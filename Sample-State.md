@@ -17,14 +17,14 @@ entities: {
             },
 
             3:{
-                id:1
+                id:3
                 username: "Dog Shelter1"
                 email: "dogshelter@gmail.com"
                 location: "New York"
                 type: "shelter"
             },
             4:{
-                id:2
+                id:4
                 username: "Dog Shelter2"
                 email: "dogshelter@gmail.com"
                 location: "Texas"
