@@ -13,7 +13,7 @@ Julian - Profile page backend
 
 Kira - Landing page frontend + Profile pages frontend
 
-Winnie - Dog index frontend
+Winnie - Dog index/show frontend
 
 ## Tuesday 9/21
 Alex - Appointments backend
