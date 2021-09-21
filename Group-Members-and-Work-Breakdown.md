@@ -31,7 +31,7 @@ Julian - Filtering backend, start websockets
 
 Kira - Filtering frontend
 
-Winnie - Start websockets (research / share with group)
+Winnie - Start websockets (research / share with group), Filtering frontend
 
 ## Thursday 9/23
 Alex - Catch up/websockets/final touch-ups
