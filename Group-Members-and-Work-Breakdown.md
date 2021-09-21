@@ -1,5 +1,5 @@
 ## Group Members
-Alex Lam (backend/fill), Julian Kang (backend/fill), Kira Porter (frontend), Winnie Ng (frontend)
+Alex Lam (backend/fill), Julian Kang (team lead/backend/fill), Kira Porter (frontend), Winnie Ng (frontend)
 
 ## Sunday 9/19
 Alex, Julian, Kira, Winnie - User authentication
