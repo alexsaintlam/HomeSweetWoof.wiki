@@ -11,7 +11,7 @@ Alex - Dog listing backend
 
 Julian - Profile page backend
 
-Kira - Landing page frontend + Profile pages frontend
+Kira - Splash page frontend + Profile pages frontend
 
 Winnie - Dog index/show frontend
 
