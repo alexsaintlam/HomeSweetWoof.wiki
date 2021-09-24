@@ -1,7 +1,7 @@
 ## [LIVE](https://homesweetwoof.herokuapp.com/#/)
 
 * Alex Lam Backend/Fill, 
-* Julian Kang Team lead/Backend/Fill)
+* Julian Kang Team lead/Backend/Fill
 * Kira Porter Frontend/Styling
 * Winnie Ng frontend/Styling
 
