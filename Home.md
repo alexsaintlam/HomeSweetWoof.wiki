@@ -1,5 +1,10 @@
 ## [LIVE](https://homesweetwoof.herokuapp.com/#/)
 
+* Alex Lam Backend/Fill, 
+* Julian Kang Team lead/Backend/Fill)
+* Kira Porter Frontend/Styling
+* Winnie Ng frontend/Styling
+
 ### Welcome to the Home Sweet Woof Wiki!
 Home Sweet Woof is a MERN stack application that connects potential dog adopters with dogs in need of a new home. Shelters may sign up and create profiles for their dogs. People looking to adopt a dog may create an account and view dogs to potentially adopt.
 
