@@ -18,5 +18,4 @@
 - If no results match, then all dogs are displayed
 
 ## Bonus Features
-- Potential adopters may 'favorite' dogs
 - Potential adopters may message with shelters
