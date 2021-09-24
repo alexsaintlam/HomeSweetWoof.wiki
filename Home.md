@@ -11,7 +11,7 @@ Home Sweet Woof is a MERN stack application that connects potential dog adopters
 - [Sample State](https://github.com/alexsaintlam/AdoptADog/wiki/Sample-State)
 
 ### Our Team
-* Alex Lam Backend/Fill, 
-* Julian Kang Team lead/Backend/Fill
-* Kira Porter Frontend/Styling
-* Winnie Ng frontend/Styling
+* Alex Lam `Backend/Fill`
+* Julian Kang `Team lead/Backend/Fill`
+* Kira Porter `Frontend/Styling`
+* Winnie Ng `frontend/Styling`
